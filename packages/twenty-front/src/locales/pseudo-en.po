@@ -2159,6 +2159,7 @@ msgid "Actions in the command menu"
 msgstr ""
 
 #. js-lingui-id: FQBaXG
+#: src/modules/object-core/workflows/versions/components/CoreWorkflowVersionLifecycleButton.tsx
 #: src/modules/settings/admin-panel/ai/components/SettingsAdminAI.tsx
 #: src/modules/settings/admin-panel/ai/components/SettingsAdminAI.tsx
 #: src/modules/settings/data-model/fields/forms/select/components/SettingsDataModelFieldSelectFormOptionRow.tsx
@@ -4490,6 +4491,11 @@ msgstr ""
 #. js-lingui-id: UDlRcx
 #: src/modules/settings/security/components/approvedAccessDomains/SettingsSecurityApprovedAccessDomainValidationEffect.tsx
 msgid "Approved access domain validated"
+msgstr ""
+
+#. js-lingui-id: f6cHac
+#: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+msgid "Approved by {teammateDeciderName}"
 msgstr ""
 
 #. js-lingui-id: 9tggYj
@@ -10048,6 +10054,7 @@ msgid "Days between triggers"
 msgstr ""
 
 #. js-lingui-id: 5y3O+A
+#: src/modules/object-core/workflows/versions/components/CoreWorkflowVersionLifecycleButton.tsx
 #: src/modules/settings/data-model/fields/forms/select/components/SettingsDataModelFieldSelectFormOptionRow.tsx
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectSettings.tsx
 #: src/modules/settings/mcp-servers/components/SettingsMcpServerDangerZone.tsx
@@ -14156,6 +14163,11 @@ msgstr ""
 #: src/modules/settings/workspace/components/WorkspaceLogoUploader.tsx
 #: src/modules/settings/workspace/components/WorkspaceLogoUploader.tsx
 msgid "Failed to upload picture"
+msgstr ""
+
+#. js-lingui-id: DdVD/P
+#: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+msgid "Failed, approved by {teammateDeciderName}"
 msgstr ""
 
 #. js-lingui-id: D98pOW
@@ -22070,6 +22082,11 @@ msgstr ""
 msgid "Not run: the record changed"
 msgstr ""
 
+#. js-lingui-id: zKAk2O
+#: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+msgid "Not run: the record changed after {teammateDeciderName} approved"
+msgstr ""
+
 #. js-lingui-id: MTqQMG
 #: src/modules/settings/emailing-domains/utils/getVerificationRecordGroupStatusDisplay.ts
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
@@ -25425,6 +25442,11 @@ msgstr ""
 #. js-lingui-id: ekCRTP
 #: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
 msgid "Rejected"
+msgstr ""
+
+#. js-lingui-id: z87rMT
+#: src/modules/ai-chat/tool-calls/components/AiChatToolCallApprovalStatusRenderer.tsx
+msgid "Rejected by {teammateDeciderName}"
 msgstr ""
 
 #. js-lingui-id: bFZR4R
