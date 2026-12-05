@@ -113,6 +113,15 @@ export const FooterNote = () => {
       >
         <Trans>Terms of Service</Trans>
       </a>
+      <StyledSeparator>•</StyledSeparator>
+      {/* grl: AGPLv3 section 13 - offer the modified source */}
+      <a
+        href="https://github.com/brucewayne9/twenty-groundrush"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Source
+      </a>
     </StyledLinksContainer>
   );
 };

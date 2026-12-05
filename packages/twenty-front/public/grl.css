@@ -1,0 +1,17 @@
+/* Groundrush branding (grl patch) — login + onboarding only */
+.grl-auth {
+  --t-color-blue: #e25e05;
+  --t-border-color-blue: #e25e05;
+  --t-accent-primary: #e25e05;
+  --t-accent-secondary: #ff7a21;
+  background: #1b1b1b;
+}
+.grl-auth button[type='submit'] {
+  background: #e25e05 !important;
+  border-color: #e25e05 !important;
+  color: #1a0900 !important;
+  font-weight: 700;
+}
+.grl-auth button[type='submit']:hover { background: #ff7a21 !important; }
+.grl-auth button[type='submit']:disabled { opacity: 0.55; }
+.grl-auth input:focus { border-color: #e25e05 !important; }

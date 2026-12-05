@@ -11,7 +11,7 @@ const StyledBackground = styled.div`
 `;
 
 export const AuthFlowLayout = () => (
-  <StyledBackground>
+  <StyledBackground className="dark grl-auth">
     <Outlet />
   </StyledBackground>
 );
