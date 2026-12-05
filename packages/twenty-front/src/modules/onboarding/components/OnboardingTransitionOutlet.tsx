@@ -55,7 +55,7 @@ export const OnboardingTransitionOutlet = () => {
   const exitSlideOffset = shouldReduceMotion ? 0 : directionalExitSlideOffset;
 
   return (
-    <StyledTransitionContainer>
+    <StyledTransitionContainer className="dark grl-auth">
       <AnimatePresence custom={exitSlideOffset}>
         <StyledTransitionPage
           key={pathname}
